@@ -4,7 +4,6 @@
     padding:60px 16px;
     position: relative;
     .contact-content {
-        max-width: 500px;
         margin: 0 auto;
     }
     h1 {
@@ -85,6 +84,94 @@
                 color: $green;
                 }
             }
+        }
+    }
+    @include breakpoint(tablet) {
+        .contact-content {
+            h1 {
+                margin-left: 162px;
+                margin-right: 161px;
+            }
+            p {
+                margin-left: 162px;
+                margin-right: 161px;
+            }
+        }
+        .contact-form {
+            margin-left: 162px;
+            margin-right: 161px;
+        }
+        .divider {
+            margin-top: 92px;
+            margin-bottom: 30px;
+            max-width: none;
+            margin-left: 30px;  
+            margin-right: 32px;
+        }
+        .footer-info {
+            display: flex;
+            flex-direction: row;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 1.5rem;
+            margin-left: 30px;  
+            margin-right: 32px;
+            .footer {
+                color: $white;
+                font-size: 24px;
+                line-height: 32px;
+                letter-spacing: 0;
+            }
+            .socials {
+                display: flex;
+                gap: 25px;
+                a {
+                    color: $white;
+                    font-size: 1.5rem;
+                    transition: color 0.3s ease;
+
+                    &:hover {
+                    color: $green;
+                    }
+                }
+            }
+        }
+    }
+    @include breakpoint(desktop) {
+        padding-left: 165px;
+        padding-right: 165px;
+        padding-bottom: 84px;
+        padding-top: 92px;
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: start;
+            justify-content: center;
+            column-gap: 220px;
+            h1 {
+                margin-bottom: 36px;
+                margin-left: 0px;
+                margin-right: 0px;
+                font-size: 88px;
+                line-height: 88px;
+                letter-spacing: -2.5px;
+                text-align: left;
+            } 
+            p {
+                margin-left: 0px;
+                margin-right: 0px;
+                grid-column: 1;
+                text-align: left;
+                max-width: 445px;
+            }
+        }
+        .contact-form {
+            grid-column: 2;
+            margin: 0;
+            text-align: left;
+            width: 100%;
+            max-width: 445px;
+            justify-self: end;
         }
     }
 }
